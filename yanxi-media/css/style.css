@@ -1,0 +1,27 @@
+﻿/* 横幅容器（控制整体大小） */
+.banner {
+    width: 100%; /* 横幅宽度始终占满屏幕 */
+    height: 500px; /* 横幅高度（可根据需要修改，如400px、600px） */
+    position: relative; /* 确保文字能定位在图片上方 */
+    overflow: hidden; /* 隐藏超出容器的部分 */
+}
+
+/* 横幅图片（自适应容器，不拉伸） */
+.banner-img {
+    width: 100%; /* 图片宽度充满容器 */
+    height: 100%; /* 图片高度充满容器 */
+    object-fit: cover; /* 核心：保持图片比例，裁剪多余部分（不拉伸） */
+    object-position: center; /* 图片居中显示（重要，避免裁剪到关键内容） */
+}
+
+/* 横幅文字（定位在图片中央） */
+.banner-text {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* 文字绝对居中 */
+    color: white;
+    text-align: center;
+    text-shadow: 0 0 10px rgba(0,0,0,0.7); /* 文字阴影，提升可读性 */
+    width: 80%; /* 文字最大宽度，避免在宽屏上太分散 */
+}
